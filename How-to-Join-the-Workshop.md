@@ -10,7 +10,7 @@ You must have RSVP'd to the workshop by April 1, 2015 to participate.  Position 
 
 ## Position Papers
 
-What should be included in your position paper?  Any number of ideas are appropriate.  The main point is to create a starting off point for planning workshop activities.
+What should be included in your position paper?  A variety of possible ideas could be appropriate.  [See the list of thinking questions to help get you started](questions.md).  The main point of a position paper is to create a starting off point for planning workshop activities.
 
 Some ideas for what to put in a position paper:
 * Explain a **personal experience** (positive and/or negative) with microservices architecture (or possibly monolithic designs).
