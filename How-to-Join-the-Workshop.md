@@ -3,7 +3,7 @@ Interested in exploring the what and why of microservices architecture?  Here is
 1. Contact one of the workshop organizers.
 2. Prepare a brief "position paper" containing your ideas, questions, and experiences and submit it to the workshop by either...
  * Fork the workshop repository in GitHub and issue a [pull request](https://help.github.com/articles/using-pull-requests/) with your position paper included.
- * Alternatively, you can send your position paper to Michael Keeling (mkeeling@neverletdown.net) and we’ll take care of committing it to the public repository.
+ * Alternatively, you can send your position paper to [Michael Keeling](https://github.com/michaelkeeling) and we'll take care of committing it to the public repository.
 3. Register for the SATURN 2015 conference.
 
 You must have RSVP'd to the workshop by April 1, 2015 to participate.  Position papers are due by April 13, 2015.
